@@ -2,6 +2,9 @@
 
 Economics student at **The Ohio State University** (B.A., expected May 2028) building systematic trading tools at the intersection of markets, macro and code.
 
+### 🚀 Founder — [Dewfall](https://dewfall.co)
+Women's wellness supplement brand built on Shopify and sold across multiple sales channels. Current lineup includes **Women's Creatine Monohydrate** and a **Wind Down Bedtime Powder**.
+
 ### 🔭 What I'm working on
 - **Quantitative Trading System** — crypto & equity index futures (Python, Pine Script, Flask)
   - Pine Script indicator for ES/NQ futures detecting SMT divergence, market-structure shifts and order blocks, scored on a four-factor confluence model with predefined stop-loss / take-profit levels
